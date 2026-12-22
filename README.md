@@ -33,10 +33,17 @@ hot-wheels-system/
 ## Responsible data use
 Use only data that the group is permitted to access and reuse. Record the source and access date. Do not scrape websites or redistribute copyrighted datasets without permission. Keep asking prices, guide estimates, and completed-sale prices clearly distinguished. Do not include personal or confidential information.
 
-## Team
-- Member 1: [Name]
-- Member 2: [Name]
-- Member 3: [Name] (group size approved by instructor; retain written confirmation if applicable)
+
+## Team 
+
+| Member | Name | Responsibilities |
+|---|---|---|
+| Member 1 | Deleon Jordan | Dataset Collection and Data Preparation |
+| Member 2 | Villaraza Jade | Requirements, Documentation and UI Design |
+| Member 3 | Velasco Ramil | GitHub Repository, Backend and System Integration |
+
+All three members will participate in system testing, model evaluation, and final documentation.
+
 
 ## Getting started
 1. Review the requirements and backlog.
